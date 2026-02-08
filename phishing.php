@@ -180,7 +180,7 @@
                         <h3 class="text-xl font-bold mb-4 text-center">Pause & Verify</h3>
                         <p class="text-gray-300 text-center">Urgent request aaye to phone pe direct company se confirm karo</p>
                     </div>
-
+                    
                     <div class="glass p-8 rounded-2xl">
                         <i class="fas fa-shield-virus text-5xl text-cyan-500 mb-6 block text-center"></i>
                         <h3 class="text-xl font-bold mb-4 text-center">Anti-Phishing Tools Use Karo</h3>
