@@ -41,10 +41,10 @@ if (session_status() === PHP_SESSION_NONE) {
                     <a href="index.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">HOME</a>
                     <a href="about_us.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">ABOUT US</a>
                     <a href="awareness.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">AWARENESS</a>
-                    <a href="phishing.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">PHISHING</a>
                     <a href="tools.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">TOOLS</a>
                     <a href="videos.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">VIDEOS</a>
                     <a href="contact_us.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">CONTACT US</a>
+                    <!-- <a href="chat/chat.php" class="nav-link text-xs md:text-sm font-black text-gray-300 hover:text-cyan-400 uppercase whitespace-nowrap">CHAT</a> -->
               
                       <?php if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin'): ?>
     <a href="./dashboard/admin_dashboard.php"
