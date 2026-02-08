@@ -3,11 +3,9 @@ session_start();
 include('../configs/database.php');
 
 if (isset($_POST['login'])) {
-    $email    = trim($_POST['email']);
-    $password = $_POST['password'];
+   extract($_POST);
 
-    // Very basic protection — in production use prepared statements!
-    $email = $conn->real_escape_string($email);
+   
 
     $sql = "SELECT * FROM users WHERE email = '$email'";
     $result = $conn->query($sql);
